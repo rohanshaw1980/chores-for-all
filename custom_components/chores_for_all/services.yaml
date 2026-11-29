@@ -1,0 +1,40 @@
+add_points:
+  fields:
+    member:
+      required: true
+      example: Asher
+      selector:
+        text:
+    points:
+      required: true
+      example: 10
+      selector:
+        number:
+          min: 1
+          max: 10000
+          mode: box
+    reason:
+      required: true
+      example: Helped without being asked
+      selector:
+        text:
+deduct_points:
+  fields:
+    member:
+      required: true
+      example: Asher
+      selector:
+        text:
+    points:
+      required: true
+      example: 10
+      selector:
+        number:
+          min: 1
+          max: 10000
+          mode: box
+    reason:
+      required: true
+      example: Left bike in the driveway
+      selector:
+        text:

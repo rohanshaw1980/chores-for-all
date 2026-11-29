@@ -1,0 +1,51 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Chores for All",
+        "description": "Click Submit to install. Then open Chores in the sidebar to add your family and chores."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Chores for All is already set up."
+    }
+  },
+  "services": {
+    "add_points": {
+      "name": "Add bonus points",
+      "description": "Give a family member bonus points.",
+      "fields": {
+        "member": {
+          "name": "Member",
+          "description": "Name of the family member."
+        },
+        "points": {
+          "name": "Points",
+          "description": "How many points."
+        },
+        "reason": {
+          "name": "Reason",
+          "description": "What the points are for."
+        }
+      }
+    },
+    "deduct_points": {
+      "name": "Deduct points",
+      "description": "Take points away from a family member (never below zero).",
+      "fields": {
+        "member": {
+          "name": "Member",
+          "description": "Name of the family member."
+        },
+        "points": {
+          "name": "Points",
+          "description": "How many points."
+        },
+        "reason": {
+          "name": "Reason",
+          "description": "Why the points were removed."
+        }
+      }
+    }
+  }
+}
